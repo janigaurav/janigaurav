@@ -9,10 +9,10 @@
 </p>
 
 - 🔭 Currently building **hybrid test automation frameworks with Playwright + TypeScript**, Dockerized API mocks / service virtualization, and GitHub Actions quality gates
-- 🛠️ Building in public: [**DiffView**](https://github.com/bitwisebro/DiffView), [**HandleHunt**](https://github.com/bitwisebro/handlehunt), [**Ramayana API**](https://github.com/bitwisebro/ramayana-api) & [**Unit Converter**](https://github.com/bitwisebro/unit-converter)
+- 🛠️ Building in public: [**DiffView**](https://github.com/janigaurav/DiffView), [**HandleHunt**](https://github.com/janigaurav/handlehunt), [**Ramayana API**](https://github.com/janigaurav/ramayana-api) & [**Unit Converter**](https://github.com/janigaurav/unit-converter)
 - 🌱 Currently exploring **serverless & zero-backend static tooling** — Cloudflare Workers, GitHub Pages, client-side-first apps
 - 💬 Ask me about **Playwright, Selenium, Cypress, Java, TypeScript, API testing, k6/JMeter performance testing, and CI/CD for quality**
-- 📫 Reach me at **[bitwisebro.github.io](https://bitwisebro.github.io)** or on [LinkedIn](https://www.linkedin.com/in/bitwisebro)
+- 📫 Reach me at **[janigaurav.github.io](https://janigaurav.github.io)** or on [LinkedIn](https://www.linkedin.com/in/bitwisebro)
 
 ---
 
@@ -53,13 +53,13 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**DiffView**](https://bitwisebro.github.io/DiffView/) | Fast, accessible, 100% client-side diff & file-compare tool — Myers diff, Web Worker offloading, `.patch` export, Playwright E2E in CI | JavaScript · GitHub Pages |
-| [**HandleHunt**](https://bitwisebro.github.io/handlehunt/) | Checks username availability across GitHub, Reddit, Instagram & YouTube simultaneously | TypeScript · React · Vite · Cloudflare Workers + KV |
-| [**Ramayana API**](https://bitwisebro.github.io/ramayana-api/) | Free, keyless REST API — 7 Kandas, 645 Sargas, 23,334 shlokas with Sanskrit, IAST & translations | Python · Static JSON · GitHub Pages |
-| [**Unit Converter**](https://bitwisebro.github.io/unit-converter/) | Precision engineering converter on exact NIST & SI 2019 constants, 16 categories, math expressions | JavaScript · Zero-dependency |
-| [**Serverless Telegram Bot**](https://github.com/bitwisebro/Serverless-Telegram-Bot) ⭐ | Serverless Telegram bot via webhooks — zero idle compute, runs on Cloudflare Workers ([live bot](https://t.me/GitaJi_Bot)) | TypeScript · Cloudflare Workers |
+| [**DiffView**](https://janigaurav.github.io/DiffView/) | Fast, accessible, 100% client-side diff & file-compare tool — Myers diff, Web Worker offloading, `.patch` export, Playwright E2E in CI | JavaScript · GitHub Pages |
+| [**HandleHunt**](https://janigaurav.github.io/handlehunt/) | Checks username availability across GitHub, Reddit, Instagram & YouTube simultaneously | TypeScript · React · Vite · Cloudflare Workers + KV |
+| [**Ramayana API**](https://janigaurav.github.io/ramayana-api/) | Free, keyless REST API — 7 Kandas, 645 Sargas, 23,334 shlokas with Sanskrit, IAST & translations | Python · Static JSON · GitHub Pages |
+| [**Unit Converter**](https://janigaurav.github.io/unit-converter/) | Precision engineering converter on exact NIST & SI 2019 constants, 16 categories, math expressions | JavaScript · Zero-dependency |
+| [**Serverless Telegram Bot**](https://github.com/janigaurav/Serverless-Telegram-Bot) ⭐ | Serverless Telegram bot via webhooks — zero idle compute, runs on Cloudflare Workers ([live bot](https://t.me/GitaJi_Bot)) | TypeScript · Cloudflare Workers |
 
-> Also: [**QAPlayground**](https://bitwisebro.github.io/QAPlayground/) — a demo site for practicing automation skills.
+> Also: [**QAPlayground**](https://janigaurav.github.io/qa-playground/) — a demo site for practicing automation skills.
 
 ---
 
@@ -83,7 +83,7 @@
 ### 🤝 Connect with me
 
 <p>
-  <a href="https://bitwisebro.github.io"><img src="https://img.shields.io/badge/Portfolio-2E394E?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://janigaurav.github.io"><img src="https://img.shields.io/badge/Portfolio-2E394E?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/bitwisebro"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://twitter.com/bitwisebro"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=X&logoColor=white" alt="X" /></a>
   <a href="https://dev.to/bitwisebro"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="DEV.to" /></a>
@@ -95,9 +95,9 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=bitwisebro&show_icons=true&locale=en&include_all_commits=true&count_private=true" alt="Gaurav's GitHub stats" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs?username=bitwisebro&show_icons=true&locale=en&layout=compact" alt="Top languages" />
-  <img height="150em" src="https://streak-stats.demolab.com/?user=bitwisebro" alt="GitHub streak" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=janigaurav&show_icons=true&locale=en&include_all_commits=true&count_private=true" alt="Gaurav's GitHub stats" />
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs?username=janigaurav&show_icons=true&locale=en&layout=compact" alt="Top languages" />
+  <img height="150em" src="https://streak-stats.demolab.com/?user=janigaurav" alt="GitHub streak" />
 </p>
 
-![Profile views](https://komarev.com/ghpvc/?username=bitwisebro&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=janigaurav&style=flat-square)
