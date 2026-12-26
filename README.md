@@ -1,8 +1,6 @@
 # Gaurav Jani
 
-SDET - II at Diligent in Bengaluru. I build Playwright and TypeScript test frameworks, parallel-safe test infrastructure, and CI quality gates. At Diligent, I built a User Store so parallel tests lock a free pooled user and reset its permissions afterward instead of colliding on shared env files.
-
-Before that, I worked at Testrig Technologies on end-to-end automation, k6 load testing, and Dockerized mocks for third-party e-commerce APIs like TikTok.
+SDET in Bengaluru. I build Playwright test frameworks, CI quality gates, and small tools on the side.
 
 [Portfolio](https://janigaurav.github.io) · [LinkedIn](https://www.linkedin.com/in/bitwisebro) · [DEV.to](https://dev.to/bitwisebro) · [X](https://twitter.com/bitwisebro)
 
@@ -19,12 +17,18 @@ Before that, I worked at Testrig Technologies on end-to-end automation, k6 load 
 
 | Area | Tools |
 | --- | --- |
-| Testing | Playwright, Selenium, Cypress, Appium, k6, Postman |
-| Languages | TypeScript, Java, JavaScript, Python, Bash |
-| Infra & data | GitHub Actions, Docker, AWS, MongoDB, MySQL, Linux |
+| Languages | <img height="20" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img height="20" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img height="20" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img height="20" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img height="20" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" /> |
+| Testing | <img height="20" src="https://img.shields.io/badge/Playwright-2E394E?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" /> <img height="20" src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" /> <img height="20" src="https://img.shields.io/badge/Cypress-17202A?style=flat-square&logo=cypress&logoColor=white" alt="Cypress" /> <img height="20" src="https://img.shields.io/badge/Appium-04EDB7?style=flat-square&logo=appium&logoColor=white" alt="Appium" /> <img height="20" src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6" /> <img height="20" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" /> |
+| Infra & data | <img height="20" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img height="20" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img height="20" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" /> <img height="20" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img height="20" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img height="20" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /> |
 
 ## Writing
 
 - [Playwright's LocatorHandler: Simplifying Web Testing and Overlay Handling](https://dev.to/bitwisebro/playwrights-locatorhandler-simplifying-web-testing-and-overlay-handling-33gb)
 - [How to Record Selenium Test Execution Video with TestNG & Java](https://dev.to/bitwisebro/how-to-record-selenium-test-execution-video-with-testng-java-4mpm)
 - [Managing Multiple Git/GitHub Accounts with SSH](https://dev.to/bitwisebro/managing-multiple-github-git-accounts-with-ssh-4io9)
+
+## Badges
+
+<a href="https://holopin.io/@bitwisebro">
+  <img src="https://holopin.me/bitwisebro" width="520" alt="Holopin badges" />
+</a>
